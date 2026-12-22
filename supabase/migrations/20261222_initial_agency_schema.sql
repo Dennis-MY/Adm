@@ -1,0 +1,3 @@
+-- Backup de la migración aplicada en Supabase Cloud (proyecto: agencia-adm / scyrsmwamzuyzvjtwbwi)
+-- Schema completo multi-workspace con RLS, índices en foreign keys y auto-onboarding por usuario.
+-- Ver historial en el panel de Supabase -> Database -> Migrations -> initial_agency_schema
